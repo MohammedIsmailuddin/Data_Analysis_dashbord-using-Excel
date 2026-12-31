@@ -26,7 +26,8 @@ Dashboard interaction <a href="https://github.com/MohammedIsmailuddin/Data_Analy
 -Merge all pivot tables into one dashboard and apply slicer to make dynamic.
 
 ## Dashboard
-https://github.com/MohammedIsmailuddin/Data_Analysis_dashbord-using-Excel/blob/main/screenshot_dataanalysis_excel.png
+<img width="974" height="398" alt="screenshot_dataanalysis_excel" src="https://github.com/user-attachments/assets/dff11bc1-0423-4c0c-872b-d03df63a8d82" />
+
 
 ## Project Insight
 -Women customers are more likely to buy products compared to men (~65%).
